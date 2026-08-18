@@ -1,0 +1,12 @@
+{
+  "actual_fleet_configs_found": false,
+  "evidence_mode": "controlled_200_service_fixture",
+  "services": 200,
+  "nodes": 307,
+  "edges": 711,
+  "cycle_count": 1,
+  "largest_cycle_size": 43,
+  "service_010_blast_radius": 261,
+  "cycle_table_blast_radius": 249,
+  "tests_passed": 18
+}
